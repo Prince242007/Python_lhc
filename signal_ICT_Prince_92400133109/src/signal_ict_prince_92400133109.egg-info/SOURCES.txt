@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+src/signal_ICT_Prince_92400133109/__init__.py
+src/signal_ICT_Prince_92400133109/operations.py
+src/signal_ICT_Prince_92400133109/trigonometric_signals.py
+src/signal_ICT_Prince_92400133109/unitary_signals.py
+src/signal_ict_prince_92400133109.egg-info/PKG-INFO
+src/signal_ict_prince_92400133109.egg-info/SOURCES.txt
+src/signal_ict_prince_92400133109.egg-info/dependency_links.txt
+src/signal_ict_prince_92400133109.egg-info/top_level.txt

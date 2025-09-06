@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: signal_ict_prince_92400133109
+Version: 0.1.1
+Summary: A Python package for generating and manipulating signals (sine, cosine, exponential, step, impulse, ramp, and operations).
+Author-email: Prince Vaghasiya <princevaghasiya204@gmail.com>
+Project-URL: Homepage, https://test.pypi.org/project/signal_ict_prince_92400133109/
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
+
+# signal_ICT_Krish__92400133108
+
+A Python package for generating and manipulating basic signals (sine, cosine, exponential, unit step, impulse, ramp) and performing operations like shifting, scaling, addition, and multiplication.
+
+---
+
+## 🚀 Installation
+
+```bash
+pip install signal_ICT_Krish__92400133108
